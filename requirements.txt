@@ -1,0 +1,10 @@
+# OpenVision-Lite Dependencies (Apache 2.0 / MIT / BSD compliant; no GPL/AGPL)
+# For NVIDIA GPU acceleration, install torch/torchvision with CUDA index first:
+#   uv pip install --python .venv\Scripts\python.exe torch torchvision --index-url https://download.pytorch.org/whl/cu124
+torch>=2.1.0
+torchvision>=0.16.0
+anomalib>=1.1.0
+gradio>=4.0.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+pillow>=10.0.0
