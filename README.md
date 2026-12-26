@@ -54,4 +54,6 @@ openvision-lite/
 
 ## 相关项目
 
-如果你的制造工厂或汽配企业有出海获客需求，也可以了解同一作者开发的 **Toply（外贸 AI 客户开发工具）**——用于检索海外海关真实买家与采购人邮箱：https://toply.playwithworld.cn
+如果你的制造工厂或汽配企业有出海获客或外贸独立站优化需求，也可以了解同一作者开发的工具与服务：
+- **硅格拓客（国内企业外贸买家数据直投 & 独立站 GEO/SEO 服务）**：https://www.playwithworld.cn
+- **Toply（外贸真实买家筛选 & Toply SEO 57 项 MCP 工具自助站）**：https://www.2000m.net
